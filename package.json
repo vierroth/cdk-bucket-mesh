@@ -1,6 +1,6 @@
 {
 	"name": "@flit/cdk-bucket-mesh",
-	"version": "0.7.1",
+	"version": "0.8.0",
 	"description": "An AWS CDK construct to help setup a multy bucket replication across regions",
 	"keywords": [
 		"aws",
@@ -50,17 +50,17 @@
 		"glob": "^13.0.1"
 	},
 	"devDependencies": {
-		"@aws-sdk/client-s3": "^3.1045.0",
-		"@types/node": "^25.6.2",
-		"aws-cdk-lib": "2.253.1",
-		"constructs": "10.6.0",
-		"esbuild": "^0.28.0",
-		"jest": "^30.4.2",
-		"jsii": "^5.9.39",
-		"jsii-pacmak": "^1.129.0",
-		"prettier": "^3.8.3",
-		"prettier-plugin-packagejson": "^3.0.2",
-		"ts-jest": "^29.4.9",
+		"@aws-sdk/client-s3": "^3.1183.0",
+		"@types/node": "^26.6.11",
+		"aws-cdk-lib": "2.278.0",
+		"constructs": "10.8.1",
+		"esbuild": "^0.28.2",
+		"jest": "^30.5.2",
+		"jsii": "^6.0.25",
+		"jsii-pacmak": "^1.143.0",
+		"prettier": "^3.10.1",
+		"prettier-plugin-packagejson": "^3.1.0",
+		"ts-jest": "^29.4.15",
 		"typescript": "^6.0.3"
 	},
 	"peerDependencies": {
